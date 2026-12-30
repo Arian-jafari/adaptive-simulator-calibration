@@ -1,6 +1,6 @@
 # Adaptive simulator calibration
 
-**How should we spend a limited simulation budget when the initial parameter range excludes the true rates?**
+**How should we spend simulation budget when the initial parameter range excludes the true rates?**
 
 This CPU research project compares ways to choose the next simulations for a stochastic Lotka–Volterra model. Given one observed predator–prey trajectory, each method searches for four reaction rates that produce similar dynamics. We also test whether the selected rates predict trajectories from new initial populations.
 
