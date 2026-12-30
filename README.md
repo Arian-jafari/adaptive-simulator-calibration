@@ -2,7 +2,7 @@
 
 **How should we spend simulation budget when the initial parameter range excludes the true rates?**
 
-This CPU research project compares ways to choose the next simulations for a stochastic Lotka–Volterra model. Given one observed predator–prey trajectory, each method searches for four reaction rates that produce similar dynamics. We also test whether the selected rates predict trajectories from new initial populations.
+This research project compares ways to choose the next simulations for a stochastic Lotka–Volterra model. Given one observed predator–prey trajectory, each method searches for four reaction rates that produce similar dynamics. We also test whether the selected rates predict trajectories from new initial populations.
 
 The experiments vary the starting range, the model used to predict simulation error, and the way candidates are sampled. The comparisons include uniform search, Gaussian processes (GPs), multilayer perceptrons (MLPs), Kolmogorov–Arnold networks (KANs), and methods that adapt a parameter box or a joint candidate density.
 
