@@ -196,3 +196,13 @@ The smoke replay completed one history. The full run completed 105 histories, 31
 ## Stage 14 · Paper-aligned LV evaluation prepared
 
 Added run_stage14.py, analyze_stage14.py, stage14_protocol.md and test_stage14.py. New master 1402026, 20 references × 3 seeds, unchanged GP/KAN fits, shuffled early stopping, independent weighted and mixed evaluations after every round. Prespecified four trajectory losses and paired reference intervals. Extracted Figure 7 from v4 vector geometry. Syntax and six synthetic tests passed. No calibration, smoke or full run executed. No performance conclusions.
+
+## 2026-12-30 · Review of saved calibration runs
+
+The completed Stage 14 report in `results/stage14-paper-comparison/REPORT.md` records 20 references and three seeds. GP-Weighted1 used 62,615 training attempts with 2,771 failures. KAN-Weighted1 used 63,217 with 4,209 failures. The 6,000 shared initial attempts count toward each method. Evaluation draws are separate. At round 10 the weighted evaluation failure rates were 2.25% and 3.00%, respectively. The paired KAN minus GP difference was 0.75 percentage points with a 95% interval from −0.69 to 2.19.
+
+Stage 17 reused Stage 8 and 9 histories for the original misspecified box, with Stage 8 master seed 8120900. The comparison covers three fixed systems, three references per system and two search seeds per reference. Each method had 625 search attempts and 50 predictive reruns. The separate held-out evaluation used 120 shortlist validation calls per method and 48 calls per endpoint at each of eight initial populations. The adaptive pool mixed a joint KDE with uniform draws, increasing the KDE fraction from 30% to 70% over four rounds.
+
+GP-Adaptive minus GP-Weighted1 gave a predictive discrepancy difference of −0.134 [−0.226, −0.042] and a held-out ensemble energy distance difference of +0.057 [0.025, 0.088]. The first metric improved on eight of nine references and the second worsened on all nine. These exploratory 95% paired t intervals average seeds within each reference. The [README results](README.md#results) summarize the recorded means. The source tables are `search-paired.csv` and `paired.csv` under `results/stage17-adaptive-original/`.
+
+The documentation check passed all 40 unit tests, the two-seed pilot, the Stage 1 smoke audit and the six-method Stage 7 smoke run. Stage 16 and 17 input checks passed. The full-run numbers above come from saved outputs.
